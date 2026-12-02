@@ -9,7 +9,7 @@ Construo APIs REST e sistemas backend orientados a consistência de dados, segur
 | Projeto | O quê | Stack |
 |---|---|---|
 | [settlement-ledger-api](https://github.com/Dev-Lks/settlement-ledger-api) | API REST de livro-razão e liquidações com JWT/RBAC, idempotência (`Idempotency-Key`), locking transacional e exportação CSV | Java 21 · Spring Boot 3 · JPA · Flyway · PostgreSQL · Docker |
-| [contas-cc](https://github.com/Dev-Lks/contas-cc) | API financeira pessoal com Bean Validation, filtros, paginação, resumo por categoria, Swagger e testes unitários/MockMvc | Java 21 · Spring Boot 3 · JPA · Flyway · PostgreSQL · React |
+| [SaldoCore](https://github.com/Dev-Lks/SaldoCore) | API financeira pessoal com Bean Validation, filtros, paginação, resumo por categoria, Swagger e testes unitários/MockMvc | Java 21 · Spring Boot 3 · JPA · Flyway · PostgreSQL · React |
 | [distributor-pos](https://github.com/Dev-Lks/distributor-pos) | PDV + controle de estoque em operação real (279 commits), RBAC, auditorias e backup automatizado | PostgreSQL · Prisma · Next.js · Docker |
 | **PokerWise** | Sistema financeiro em produção (120+ usuários/dia): modelagem relacional normalizada, RLS, ETL (~63k linhas) e livro-razão | PostgreSQL · SQL · Python ETL · Next.js |
 | [AgroSense](https://github.com/AgroSense-UEMG) | Plataforma IoT na UEMG — atuação no squad de API REST, isolamento por perfil e persistência | Django REST · PostgreSQL · Docker · React |
